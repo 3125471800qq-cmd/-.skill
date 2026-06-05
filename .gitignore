@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# OS
+.DS_Store
+desktop.ini
+
+# Test / Build
+build/
+dist/
+*.log
+.coverage
+htmlcov/
+.tox/
+
+# Secrets / local config
+.env
+.env.local
+*.pem
+secrets.yaml
+
+# Data files (never commit)
+*.jsonl.bak
+output/
+distill/
+*.tmp
+*.bak
+
+# Skill itself (rooted at .trae/skills/, not here)
+.trae/
